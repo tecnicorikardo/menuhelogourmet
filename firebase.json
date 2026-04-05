@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "public": "cardapio",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/setup-appwrite.js",
+      "**/seed.html"
+    ]
+  }
+}

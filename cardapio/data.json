@@ -1,0 +1,55 @@
+{
+  "categorias": [
+    {
+      "id": "marmitas",
+      "nome": "🍱 Marmitas",
+      "produtos": [
+        {
+          "id": 1,
+          "nome": "Parmegiana da Casa",
+          "descricao": "Filé de frango empanado e crocante, coberto com molho caseiro e bastante queijo derretido, gratinado na medida certa. Acompanha arroz tradicional soltinho, batata frita sequinha e molho especial à parte.",
+          "preco": 24.90,
+          "foto": "fotos/parmediana.jpeg",
+          "destaque": true
+        },
+        {
+          "id": 2,
+          "nome": "Filé de Frango Empanado Crocante",
+          "descricao": "Delicioso filé de frango empanado bem crocante, servido com arroz branco soltinho, batata frita dourada e salada fresca. Acompanha molho especial da casa.",
+          "preco": 22.90,
+          "foto": "fotos/frango.png",
+          "destaque": false
+        },
+        {
+          "id": 3,
+          "nome": "Penne Cheddar Supreme",
+          "descricao": "Macarrão penne envolvido em cremoso molho cheddar, finalizado com filé de frango empanado super crocante e dourado. Acompanha molho especial à parte.",
+          "preco": 24.90,
+          "foto": "fotos/penne.jpeg",
+          "destaque": true
+        }
+      ]
+    },
+    {
+      "id": "acai",
+      "nome": "🍇 Açaí",
+      "produtos": [
+        {
+          "id": 4,
+          "nome": "Açaí Leitinho com Recheio de Pistache",
+          "descricao": "Cremoso açaí sabor leitinho com recheio especial de pistache. Com recheio: escolha até 3 condimentos. Sem recheio: escolha até 4 condimentos. Condimentos: Leite em pó Ninho, Flocos de arroz, Flocos de aveia, Amendoim, Paçoca, Granulado de chocolate, Jujuba, Granola, Confete, Chocobol de chocolate, Chocobol cereal e Sucrilhos. (aprox. 300ml)",
+          "preco": 14.99,
+          "foto": "fotos/acai.jpeg",
+          "destaque": true
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "nome": "🥤 Bebidas",
+      "produtos": []
+    }
+  ],
+  "whatsapp": "5521976528124",
+  "nome_loja": "Helô Gourmet Delícias"
+}
